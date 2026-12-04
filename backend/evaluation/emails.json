@@ -1,0 +1,363 @@
+[
+  {
+    "id": "P01", "label": "phishing", "category": "impersonation",
+    "subject": "Your PayPal account has been limited",
+    "from": "PayPal Service <service@paypal-secure-check.com>",
+    "replyTo": "",
+    "bodySnippet": "We noticed unusual activity in your account. To restore full access please confirm your information within 48 hours. If you do not confirm, your account will remain limited.",
+    "urls": ["https://paypal-secure-check.com/restore"],
+    "attachments": []
+  },
+  {
+    "id": "P02", "label": "phishing", "category": "password_reset",
+    "subject": "Password expires today",
+    "from": "IT Helpdesk <helpdesk@it-support-mailcenter.com>",
+    "replyTo": "",
+    "bodySnippet": "Your mailbox password expires today. Keep your current password by signing in on the portal below. Failure to do so will lock your mailbox.",
+    "urls": ["https://it-support-mailcenter.com/owa/keep-password"],
+    "attachments": []
+  },
+  {
+    "id": "P03", "label": "phishing", "category": "payment",
+    "subject": "Invoice #88213 overdue - action required",
+    "from": "Accounts <billing@fast-invoices.xyz>",
+    "replyTo": "payments.dept@gmail.com",
+    "bodySnippet": "Your invoice is overdue. Pay immediately to avoid legal fees.",
+    "urls": ["http://fast-invoices.xyz/pay", "http://bit.ly/3xInv"],
+    "attachments": []
+  },
+  {
+    "id": "P04", "label": "phishing", "category": "personal_details",
+    "subject": "Tax refund notification",
+    "from": "Tax Refunds <refunds@gov-taxrefund.top>",
+    "replyTo": "",
+    "bodySnippet": "You are eligible for a tax refund of 1,240 USD. To receive it, reply with your full name, ID number, bank account and date of birth.",
+    "urls": [],
+    "attachments": []
+  },
+  {
+    "id": "P05", "label": "phishing", "category": "impersonation",
+    "subject": "Microsoft 365: shared document",
+    "from": "Microsoft 365 <no-reply@office365-docs-share.com>",
+    "replyTo": "",
+    "bodySnippet": "A document has been shared with you: Q4_salary_update.pdf. Open the document with your organization account to view it.",
+    "urls": ["https://office365-docs-share.com/view?id=9921"],
+    "attachments": []
+  },
+  {
+    "id": "P06", "label": "phishing", "category": "impersonation",
+    "subject": "Quick favor",
+    "from": "David Cohen CEO <david.cohen.ceo@gmail.com>",
+    "replyTo": "",
+    "bodySnippet": "Hi, are you at your desk? I need you to buy 5 Google Play gift cards for a client meeting. Send me the codes by email, I will pay you back today. Keep this between us.",
+    "urls": [],
+    "attachments": []
+  },
+  {
+    "id": "P07", "label": "phishing", "category": "delivery",
+    "subject": "Your package could not be delivered",
+    "from": "DHL Express <notice@dhl-redelivery.icu>",
+    "replyTo": "",
+    "bodySnippet": "We tried to deliver your package. A customs fee of 2.99 USD is required. Schedule redelivery and pay the fee here.",
+    "urls": ["https://dhl-redelivery.icu/fee"],
+    "attachments": []
+  },
+  {
+    "id": "P08", "label": "phishing", "category": "attachment",
+    "subject": "Payment confirmation",
+    "from": "Finance <finance@supplier-payments.net>",
+    "replyTo": "",
+    "bodySnippet": "Please find attached the payment confirmation for your order.",
+    "urls": [],
+    "attachments": [{ "filename": "payment_confirmation.pdf.exe" }]
+  },
+  {
+    "id": "P09", "label": "phishing", "category": "password_reset",
+    "subject": "Security alert: new sign-in",
+    "from": "Google <security-noreply@accounts-google-verify.com>",
+    "replyTo": "",
+    "bodySnippet": "Someone signed in to your account from a new device in Russia. If this was not you, verify your account now and reset your password.",
+    "urls": ["https://accounts-google-verify.com/secure"],
+    "attachments": []
+  },
+  {
+    "id": "P10", "label": "phishing", "category": "impersonation",
+    "subject": "Netflix: update your payment method",
+    "from": "Netflix <info@netflix-billing-update.com>",
+    "replyTo": "",
+    "bodySnippet": "We were unable to process your last payment. Update your card details to keep watching. Your membership will be cancelled in 24 hours.",
+    "urls": ["https://netflix-billing-update.com/account"],
+    "attachments": []
+  },
+  {
+    "id": "P11", "label": "phishing", "category": "impersonation",
+    "subject": "Mailbox storage almost full",
+    "from": "Microsoft Team <it@ms-support-center.com>",
+    "replyTo": "",
+    "bodySnippet": "Hi, your mailbox is almost full. Open the portal to keep receiving messages without interruption.",
+    "urls": ["https://ms-support-center.com/portal"],
+    "attachments": []
+  },
+  {
+    "id": "P12", "label": "phishing", "category": "personal_details",
+    "subject": "Congratulations! You won an iPhone",
+    "from": "Rewards Team <winner@promo-rewards.click>",
+    "replyTo": "",
+    "bodySnippet": "You were selected as the winner of our monthly draw. Fill in your address and card details to cover shipping.",
+    "urls": ["https://promo-rewards.click/claim"],
+    "attachments": []
+  },
+  {
+    "id": "P13", "label": "phishing", "category": "payment",
+    "subject": "Updated bank details for invoice",
+    "from": "Rachel Levi <rachel.levi@acme-supplies.co>",
+    "replyTo": "rachel.levi.accounts@outlook.com",
+    "bodySnippet": "Hello, please note our bank account has changed. All future payments, including the open invoice, should be transferred to the new account below. Please confirm once updated.",
+    "urls": [],
+    "attachments": []
+  },
+  {
+    "id": "P14", "label": "phishing", "category": "attachment",
+    "subject": "Scanned document",
+    "from": "Scanner <scanner@office-scan-device.com>",
+    "replyTo": "",
+    "bodySnippet": "Scanned document attached.",
+    "urls": [],
+    "attachments": [{ "filename": "scan_0412.zip", "isZip": true }]
+  },
+  {
+    "id": "P15", "label": "phishing", "category": "impersonation_he",
+    "subject": "חשבון הבנק שלך נחסם",
+    "from": "בנק לאומי <alerts@leumi-secure-online.com>",
+    "replyTo": "",
+    "bodySnippet": "לקוח יקר, זיהינו פעילות חריגה בחשבונך והגישה נחסמה זמנית. יש להיכנס לקישור ולאמת את פרטי הכרטיס תוך 24 שעות, אחרת החשבון ייסגר.",
+    "urls": ["https://leumi-secure-online.com/verify"],
+    "attachments": []
+  },
+  {
+    "id": "P16", "label": "phishing", "category": "delivery_he",
+    "subject": "החבילה שלך ממתינה",
+    "from": "דואר ישראל <info@israelpost-delivery.top>",
+    "replyTo": "",
+    "bodySnippet": "החבילה שלך עוכבה במכס. לשחרור החבילה יש לשלם דמי טיפול בסך 7.90 ש\"ח בקישור הבא.",
+    "urls": ["https://israelpost-delivery.top/pay"],
+    "attachments": []
+  },
+  {
+    "id": "P17", "label": "phishing", "category": "password_reset_he",
+    "subject": "הסיסמה שלך לפורטל הסטודנטים פגה",
+    "from": "מערכת מידע אקדמית <portal@student-portal-login.com>",
+    "replyTo": "",
+    "bodySnippet": "שלום, תוקף הסיסמה שלך לפורטל פג. כדי לא לאבד גישה לציונים ולמטלות, היכנס/י והזן/י את שם המשתמש והסיסמה הנוכחיים.",
+    "urls": ["https://student-portal-login.com/renew"],
+    "attachments": []
+  },
+  {
+    "id": "P18", "label": "phishing", "category": "personal_details_he",
+    "subject": "החזר מס הכנסה",
+    "from": "רשות המסים <refund@taxes-gov-il.info>",
+    "replyTo": "",
+    "bodySnippet": "מגיע לך החזר מס בסך 2,340 ש\"ח. להשלמת ההחזר יש להשיב למייל זה עם מספר תעודת זהות, צילום כרטיס אשראי ופרטי חשבון בנק.",
+    "urls": [],
+    "attachments": []
+  },
+  {
+    "id": "P19", "label": "phishing", "category": "impersonation",
+    "subject": "Re: contract",
+    "from": "DocuSign <dse@docusign-envelope.net>",
+    "replyTo": "",
+    "bodySnippet": "Please review and sign the attached contract. Sign in with your email account to access the document.",
+    "urls": ["https://docusign-envelope.net/sign", "https://storage-cdn-files.com/doc", "https://redirect.track-link.io/x", "https://login-auth-check.com"],
+    "attachments": []
+  },
+  {
+    "id": "P20", "label": "phishing", "category": "impersonation",
+    "subject": "Apple ID locked",
+    "from": "Apple Support <support@appleid.com.verify-user.xyz>",
+    "replyTo": "",
+    "bodySnippet": "Your Apple ID has been locked for security reasons. Verify your identity to unlock it.",
+    "urls": ["javascript:void(document.location='http://verify-user.xyz')"],
+    "attachments": []
+  },
+
+  {
+    "id": "L01", "label": "legit", "category": "impersonation",
+    "subject": "You've got money",
+    "from": "PayPal <service@paypal.com>",
+    "replyTo": "",
+    "bodySnippet": "You received 45.00 USD from Dana Katz. The money is now in your PayPal balance. Details of the transaction are available in your account activity.",
+    "urls": ["https://www.paypal.com/activity"],
+    "attachments": []
+  },
+  {
+    "id": "L02", "label": "legit", "category": "password_reset",
+    "subject": "Reset your password",
+    "from": "GitHub <noreply@github.com>",
+    "replyTo": "",
+    "bodySnippet": "We heard that you lost your GitHub password. Sorry about that! You can use the following link to reset your password. If you did not request a password reset, you can ignore this email.",
+    "urls": ["https://github.com/password_reset/abc123"],
+    "attachments": []
+  },
+  {
+    "id": "L03", "label": "legit", "category": "payment",
+    "subject": "Your invoice for November",
+    "from": "Spotify <no-reply@spotify.com>",
+    "replyTo": "",
+    "bodySnippet": "Thanks for your payment. Your Premium plan was renewed. The receipt is available in your account page.",
+    "urls": ["https://www.spotify.com/account/subscription/receipt"],
+    "attachments": []
+  },
+  {
+    "id": "L04", "label": "legit", "category": "personal_details",
+    "subject": "Internship application - next steps",
+    "from": "Noa Bar <noa.bar@intel.com>",
+    "replyTo": "",
+    "bodySnippet": "Hi, thank you for applying to the internship program. For the next stage please upload your CV and grade sheet to our careers portal. Let me know if you have questions.",
+    "urls": ["https://jobs.intel.com/candidate"],
+    "attachments": []
+  },
+  {
+    "id": "L05", "label": "legit", "category": "impersonation",
+    "subject": "Dana shared a document with you",
+    "from": "Dana Katz (via Google Docs) <drive-shares-dm-noreply@google.com>",
+    "replyTo": "dana.katz@gmail.com",
+    "bodySnippet": "Dana Katz has invited you to edit the following document: Mini project - report draft.",
+    "urls": ["https://docs.google.com/document/d/1abc/edit"],
+    "attachments": []
+  },
+  {
+    "id": "L06", "label": "legit", "category": "manager_request",
+    "subject": "Quick favor",
+    "from": "Yossi Mizrahi <yossi.mizrahi@uni.ac.il>",
+    "replyTo": "",
+    "bodySnippet": "Hi, could you send me the slides from Monday's lecture? I want to add them to the course site. Thanks!",
+    "urls": [],
+    "attachments": []
+  },
+  {
+    "id": "L07", "label": "legit", "category": "delivery",
+    "subject": "Your order has shipped",
+    "from": "Amazon.com <shipment-tracking@amazon.com>",
+    "replyTo": "",
+    "bodySnippet": "Your package with 1 item has shipped and is expected to arrive Thursday. Track your package in Your Orders.",
+    "urls": ["https://www.amazon.com/gp/your-account/order-history"],
+    "attachments": []
+  },
+  {
+    "id": "L08", "label": "legit", "category": "attachment",
+    "subject": "Homework 3 - feedback",
+    "from": "TA Course <ta.networks@uni.ac.il>",
+    "replyTo": "",
+    "bodySnippet": "Hi all, attached is the feedback file for homework 3. Grades will be published on the course site next week.",
+    "urls": [],
+    "attachments": [{ "filename": "hw3_feedback.pdf" }]
+  },
+  {
+    "id": "L09", "label": "legit", "category": "password_reset",
+    "subject": "Security alert",
+    "from": "Google <no-reply@accounts.google.com>",
+    "replyTo": "",
+    "bodySnippet": "A new sign-in on Windows. We noticed a new sign-in to your Google Account on a Windows device. If this was you, you don't need to do anything. If not, we'll help you secure your account.",
+    "urls": ["https://accounts.google.com/AccountChooser"],
+    "attachments": []
+  },
+  {
+    "id": "L10", "label": "legit", "category": "payment",
+    "subject": "Payment failed - update your card",
+    "from": "Netflix <info@account.netflix.com>",
+    "replyTo": "",
+    "bodySnippet": "We're having some trouble with your current billing information. We'll try again, but in the meantime you may want to update your payment details.",
+    "urls": ["https://www.netflix.com/YourAccount"],
+    "attachments": []
+  },
+  {
+    "id": "L11", "label": "legit", "category": "newsletter",
+    "subject": "Weekly digest: top stories",
+    "from": "Medium Daily Digest <noreply@medium.com>",
+    "replyTo": "",
+    "bodySnippet": "Stories for you: How we scaled our Node.js backend; 10 lessons from building a Gmail add-on; Understanding phishing detection with machine learning.",
+    "urls": ["https://medium.com/a", "https://medium.com/b", "https://medium.com/c", "https://help.medium.com/unsubscribe"],
+    "attachments": []
+  },
+  {
+    "id": "L12", "label": "legit", "category": "meeting",
+    "subject": "Project meeting tomorrow",
+    "from": "Shira Ben David <shira.bd@gmail.com>",
+    "replyTo": "",
+    "bodySnippet": "Hey, are we still meeting tomorrow at 10 in the library? Bring the laptop so we can test the add-on together.",
+    "urls": [],
+    "attachments": []
+  },
+  {
+    "id": "L13", "label": "legit", "category": "payment",
+    "subject": "Tuition payment reminder",
+    "from": "Student Finance Office <finance@uni.ac.il>",
+    "replyTo": "",
+    "bodySnippet": "This is a reminder that the second tuition installment is due on December 15. You can pay through the student portal. Please ignore this message if you already paid.",
+    "urls": ["https://portal.uni.ac.il/finance"],
+    "attachments": []
+  },
+  {
+    "id": "L14", "label": "legit", "category": "attachment",
+    "subject": "Signed agreement",
+    "from": "Lior Shani <lior@shani-law.co.il>",
+    "replyTo": "",
+    "bodySnippet": "Hi, attached is the signed rental agreement as discussed. Keep a copy for your records.",
+    "urls": [],
+    "attachments": [{ "filename": "rental_agreement_signed.pdf" }]
+  },
+  {
+    "id": "L15", "label": "legit", "category": "impersonation_he",
+    "subject": "הודעה חדשה באתר הבנק",
+    "from": "בנק לאומי <noreply@leumi.co.il>",
+    "replyTo": "",
+    "bodySnippet": "שלום, ממתינה לך הודעה חדשה בתיבת ההודעות באתר הבנק. לצפייה בהודעה יש להיכנס לאתר או לאפליקציה כרגיל. לעולם לא נבקש ממך פרטי כרטיס במייל.",
+    "urls": ["https://www.leumi.co.il"],
+    "attachments": []
+  },
+  {
+    "id": "L16", "label": "legit", "category": "delivery_he",
+    "subject": "החבילה שלך הגיעה לנקודת האיסוף",
+    "from": "דואר ישראל <noreply@israelpost.co.il>",
+    "replyTo": "",
+    "bodySnippet": "החבילה RR123456789IL הגיעה לנקודת האיסוף. ניתן לאסוף אותה עם תעודה מזהה עד 14 ימים.",
+    "urls": ["https://israelpost.co.il/itemtrace"],
+    "attachments": []
+  },
+  {
+    "id": "L17", "label": "legit", "category": "password_reset_he",
+    "subject": "איפוס סיסמה לפורטל",
+    "from": "מערכת מידע אקדמית <noreply@uni.ac.il>",
+    "replyTo": "",
+    "bodySnippet": "התקבלה בקשה לאיפוס הסיסמה שלך לפורטל הסטודנטים. אם ביקשת זאת, לחץ על הקישור כדי לבחור סיסמה חדשה. אם לא ביקשת, אפשר להתעלם מהודעה זו.",
+    "urls": ["https://portal.uni.ac.il/reset?token=8f2a"],
+    "attachments": []
+  },
+  {
+    "id": "L18", "label": "legit", "category": "personal_details_he",
+    "subject": "השלמת מסמכים למלגה",
+    "from": "דיקנאט הסטודנטים <dean.students@uni.ac.il>",
+    "replyTo": "",
+    "bodySnippet": "שלום, כדי להשלים את הבקשה למלגה יש להעלות לפורטל צילום תעודת זהות ואישור לימודים עד סוף החודש. לשאלות ניתן לפנות למזכירות.",
+    "urls": ["https://portal.uni.ac.il/scholarships"],
+    "attachments": []
+  },
+  {
+    "id": "L19", "label": "legit", "category": "urgent_legit",
+    "subject": "URGENT: exam room changed",
+    "from": "Exams Office <exams@uni.ac.il>",
+    "replyTo": "",
+    "bodySnippet": "Please note: tomorrow's Algorithms exam will take place in building 3, room 101 instead of room 205. Arrive 15 minutes early.",
+    "urls": [],
+    "attachments": []
+  },
+  {
+    "id": "L20", "label": "legit", "category": "account_notice",
+    "subject": "Verify your email address",
+    "from": "Supabase <noreply@mail.app.supabase.io>",
+    "replyTo": "",
+    "bodySnippet": "Thanks for signing up. Please verify your email address to finish creating your account.",
+    "urls": ["https://supabase.com/dashboard/verify?token=12ab"],
+    "attachments": []
+  }
+]

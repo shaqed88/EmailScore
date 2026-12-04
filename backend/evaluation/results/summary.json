@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-04T10:28:46.304Z",
+  "n": 40,
+  "intel": false,
+  "configs": {
+    "rules": {
+      "metrics": {
+        "tp": 4,
+        "fn": 16,
+        "fp": 2,
+        "tn": 18,
+        "detection_rate": 0.2,
+        "false_positive_rate": 0.1,
+        "precision": 0.6666666666666666,
+        "accuracy": 0.55,
+        "f1": 0.30769230769230765,
+        "avg_latency_ms": 0,
+        "p95_latency_ms": 1
+      },
+      "errors": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P09",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "L10",
+        "L20"
+      ]
+    },
+    "rules+nb": {
+      "metrics": {
+        "tp": 5,
+        "fn": 15,
+        "fp": 2,
+        "tn": 18,
+        "detection_rate": 0.25,
+        "false_positive_rate": 0.1,
+        "precision": 0.7142857142857143,
+        "accuracy": 0.575,
+        "f1": 0.37037037037037035,
+        "avg_latency_ms": 9,
+        "p95_latency_ms": 1
+      },
+      "errors": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "L10",
+        "L20"
+      ]
+    },
+    "rules+nb+llm": {
+      "metrics": {
+        "tp": 20,
+        "fn": 0,
+        "fp": 0,
+        "tn": 20,
+        "detection_rate": 1,
+        "false_positive_rate": 0,
+        "precision": 1,
+        "accuracy": 1,
+        "f1": 1,
+        "avg_latency_ms": 1788,
+        "p95_latency_ms": 2385
+      },
+      "errors": []
+    }
+  }
+}
